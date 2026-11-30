@@ -1,6 +1,6 @@
 cask "tidewatch" do
-  version "0.3.4"
-  sha256 "f9621634a65907acec8cc74b3897ceb6951ca894831bb35c8f0ce3a2f5dd5bec"
+  version "0.3.5"
+  sha256 "8a836b71522e15f5de03d095d5a5eb1a6486515ce3628e212fae73cb2ac7bd38"
 
   url "https://github.com/Hobo-Ware/tidewatch/releases/download/v#{version}/tidewatch-#{version}-universal.app.zip"
   name "Tidewatch"
